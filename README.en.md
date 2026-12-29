@@ -13,7 +13,9 @@ A personal rewrote version of the manuscript font 'Bastarda' · OTF
 
 ## Background
 
-This is Versahein's personal rewrote version of the manuscript font 'Bastarda', made and exported with FontForge. The font file is in OTF format.
+Bastarda (also lettre bâtarde or hybrida) is a manuscript book hand that flourished in 14th–15th century Western Europe, especially in France, the Netherlands, and Germany. It sits between the formal Gothic book hand (textualis) and the faster documentary cursive (cursiva) — a hybrid of the two, which is exactly where the name "bastard" comes from. It keeps blackletter's heavy strokes and sharp terminals, yet takes on cursive speed, a gentle forward slant, and extended ascenders and descenders. At the time it was widely used for court documents and vernacular narratives, most famously in the manuscripts of the Burgundian court.
+
+This is Versahein's personal rewrote version of the Bastarda hand. Rather than copying any single manuscript, it draws on many Bastarda manuscripts, distills their shared letterform patterns, and refines them with a personal touch, with spacing, punctuation, and ligatures reworked for digital typesetting — aiming to keep the breathing rhythm of the handwritten page on screen and in print. Made and exported with FontForge; the font file is in OTF format.
 
 The font currently covers lowercase letters a–z, common punctuation (space, quotation mark, apostrophe, comma, hyphen, period, colon, semicolon, middle dot), and six ligatures: `ld`, `pp`, `ll`, `st`, `ct`, and `or`. The FontForge source file (`.sfd`) is included in the repository for further glyph editing, and the original archive `BastardaV.rewrote.rar` is kept as well.
 

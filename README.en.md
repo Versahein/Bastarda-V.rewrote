@@ -13,27 +13,9 @@ A personal rewrote version of the manuscript font 'Bastarda' · OTF
 
 ## Background
 
-This is Versahein's personal rewrote version of the manuscript font 'Bastarda', made and exported with FontForge. The font file is in OTF format (not TTF).
+This is Versahein's personal rewrote version of the manuscript font 'Bastarda', made and exported with FontForge. The font file is in OTF format.
 
-The font currently covers lowercase letters a–z, common punctuation (space, quotation mark, apostrophe, comma, hyphen, period, colon, semicolon, middle dot), and six ligatures: `ld`, `pp`, `ll`, `st`, `ct`, and `or`.
-
-## File Structure
-
-```text
-Bastarda-V.rewrote/
-├── otf安装文件及ff源文件/          (OTF installer & FontForge source)
-│   ├── BastardaV.rewrite.otf    Font file (OTF)
-│   └── BastardaV.rewrite.sfd    FontForge source file
-├── photoshop内调试.png          Debugging screenshot in Photoshop
-├── word内调试.png               Debugging screenshot in Word
-├── 小写展示.jpg                 Lowercase specimen
-├── 效果展示/                      (Showcase)
-│   ├── DV}VDM}HW)G1E[$NU`_H)YU.png
-│   └── 改 Batarde 创世纪拉丁文第一章应用展示.pdf
-├── BastardaV.rewrote.rar         Original archive (same contents as above)
-├── README.md
-└── README.en.md
-```
+The font currently covers lowercase letters a–z, common punctuation (space, quotation mark, apostrophe, comma, hyphen, period, colon, semicolon, middle dot), and six ligatures: `ld`, `pp`, `ll`, `st`, `ct`, and `or`. The FontForge source file (`.sfd`) is included in the repository for further glyph editing, and the original archive `BastardaV.rewrote.rar` is kept as well.
 
 ## Installation
 
@@ -42,13 +24,27 @@ Download `otf安装文件及ff源文件/BastardaV.rewrite.otf` and install it:
 - **Windows**: right-click the font file and choose "Install" or "Install for all users".
 - **macOS**: double-click the font file and click "Install Font" in Font Book.
 
-After installation, select `BastardaV.rewrite` from the font list in your application. To edit the glyphs, open the `.sfd` source file in the same folder with FontForge.
+After installation, select `BastardaV.rewrite` from the font list in your application.
 
-## Preview
+## Enabling Ligatures
 
-- `小写展示.jpg`: the full lowercase set
-- `photoshop内调试.png`, `word内调试.png`: debugging screenshots in Photoshop and Word
-- `效果展示/`: showcase image, plus a PDF setting Genesis chapter 1 in Latin with this font
+The six ligatures (`ld`, `pp`, `ll`, `st`, `ct`, `or`) only appear when OpenType ligatures are enabled in your application. The two debugging screenshots in the repository root show how:
+
+**Word** (`word内调试.png`): select the text, open the Font dialog → Advanced tab → under "OpenType Features", set "Ligatures" to "All".
+
+<img src="word%E5%86%85%E8%B0%83%E8%AF%95.png" alt="Enabling ligatures in Word" width="480">
+
+**Photoshop** (`photoshop内调试.png`): in the Character panel, turn on the "Standard Ligatures" button (the `fi` icon) at the bottom.
+
+<img src="photoshop%E5%86%85%E8%B0%83%E8%AF%95.png" alt="Enabling standard ligatures in Photoshop" width="320">
+
+## Showcase
+
+The lowercase set together with the six ligatures:
+
+<img src="%E6%95%88%E6%9E%9C%E5%B1%95%E7%A4%BA/DV%7DVDM%7DHW%29G1E%5B%24NU%60_H%29YU.png" alt="Showcase" width="720">
+
+For a real typesetting example, see the [Genesis chapter 1 in Latin PDF](%E6%95%88%E6%9E%9C%E5%B1%95%E7%A4%BA/%E6%94%B9%20Batarde%20%E5%88%9B%E4%B8%96%E7%BA%AA%E6%8B%89%E4%B8%81%E6%96%87%E7%AC%AC%E4%B8%80%E7%AB%A0%E5%BA%94%E7%94%A8%E5%B1%95%E7%A4%BA.pdf).
 
 ## Author
 
